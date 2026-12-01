@@ -1,97 +1,97 @@
-<p align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2d0ZjNza2RkdHU5Nmp3cWlpcWNuY2JnazJ6aWg1dXNvaG14NGM0OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0MYPWj8QHG7FAgpy/giphy.gif" width="600" />
-</p>
+<div align="center">
 
-<h1 align="center">¡Hola, soy Emiliano Olivos!</h1>
+  # ¡Hola, soy Emiliano Olivos! 
+  
+  **Estudiante de Ingeniería en Ciencias de la Computación | Full-Stack Developer**  
+   Puebla, México 
 
-<p align="center">
-  Un estudiante de Ingeniería en Ciencias de la Computación apasionado por el desarrollo web desde Puebla, México. 🇲🇽 <br />
-  Bienvenido/a a mi perfil, donde comparto mi viaje en el mundo del código y algunos de mis proyectos.
-</p>
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emiliano-olivos-beltran-55a9ba372)
+  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:olivosemiliano@gmail.com)
+  [![Portfolio](https://img.shields.io/badge/Website-Personal-000000?style=flat-square&logo=aboutdotme&logoColor=white)](https://elyscent-mx.netlify.app/)
+
+</div>
 
 ---
+
+###  Sobre Mí
+
+-  Enfocado en el desarrollo full-stack moderno construyendo aplicaciones con **Angular, React, Node.js y TypeScript**.
+-  Fortaleciendo habilidades en arquitectura backend, consumo de APIs REST y el ecosistema **.NET / C#**.
+-  Experiencia en trabajo colaborativo bajo metodologías ágiles utilizando herramientas como **Jira, Git y Bitbucket**.
+-  Interesado en contribuir a proyectos de **código abierto** y soluciones que generen impacto real.
+-  Hablemos de desarrollo web, patrones de diseño o arquitecturas escalables.
+
+---
+
+###  Stack Tecnológico
+
+<div align="center">
+
+  **Frontend**  
+  <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,angular&theme=dark" alt="Frontend Tech" />
+
+  <br />
+
+  **Backend & Bases de Datos**  
+  <img src="https://skillicons.dev/icons?i=nodejs,python,django,cs,dotnet,php&theme=dark" alt="Backend Tech" />
+
+  <br />
+
+  **Herramientas & Entorno**  
+  <img src="https://skillicons.dev/icons?i=git,github,bitbucket,docker,postman,vscode&theme=dark" alt="Tools" />
+
+</div>
+
+---
+
+###  Proyectos Destacados
 
 <table>
   <tr>
-    <td valign="top" width="60%">
-      <h3>
-        <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2d0ZjNza2RkdHU5Nmp3cWlpcWNuY2JnazJ6aWg1dXNvaG14NGM0OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0MYPWj8QHG7FAgpy/giphy.gif" width="50px">
-        &nbsp;Sobre Mí
-      </h3>
-      <ul>
-        <li>Estoy inmerso en proyectos full-stack utilizando <strong>Angular, Node.js y TypeScript</strong>.</li>
-        <li>Ampliando mis conocimientos en consumo de APIs, optimización de rendimiento y el ecosistema <strong>.NET / C#</strong>.</li>
-        <li>Trabajo con flujos y herramientas ágiles como <strong>Jira y Bitbucket</strong>.</li>
-        <li>Busco colaborar en proyectos innovadores de <strong>código abierto</strong> que impacten a la comunidad.</li>
-        <li>Pregúntame sobre <strong>JavaScript, React, Angular</strong> o cualquier tema de desarrollo web.</li>
-        <li>Contáctame a través de mi <a href="mailto:olivosemiliano@gmail.com"><strong>email</strong></a> o por <a href="https://www.linkedin.com/in/emiliano-olivos-beltran-55a9ba372"><strong>LinkedIn</strong></a>.</li>
-      </ul>
+    <td width="50%" valign="top">
+      <h4> Elyscent — Plataforma E-commerce</h4>
+      <p>Plataforma web comercial diseñada para la gestión activa de pedidos, inventario y exhibición de catálogo para emprendimiento local.</p>
+      <p><b>Stack:</b> React, JavaScript, CSS3, Netlify</p>
+      <a href="https://elyscent-mx.netlify.app/" target="_blank">
+        <img src="https://img.shields.io/badge/Demo_En_Vivo-4CAF50?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" />
+      </a>
     </td>
-    <td valign="top" width="40%">
-      <h3>
-        <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeW93YXZ2MnpsbGN0b2s4dTJ6ZzVudzF4dmtoZG5pbnprZ3JnNzQxZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/U4FkC2VqpeNRHjTDQ5/giphy.gif" width="50px">
-        &nbsp;Mi Stack de Tecnologías
-      </h3>
-      <p align="center">
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=html,css,scss,js,ts,react,angular,nodejs,python,django,cs,dotnet,c#,git,github,bitbucket,docker,postman,vscode,php&perline=5" alt="Mis Habilidades" />
-        </a>
-      </p>
+    <td width="50%" valign="top">
+      <h4> Clasificador CNN para Señales de Tráfico</h4>
+      <p>Entrenamiento y evaluación de una Red Neuronal Convolucional (CNN) orientada a la detección y clasificación precisa de señales viales.</p>
+      <p><b>Stack:</b> Python, Deep Learning, Computer Vision</p>
+      <a href="https://github.com/0l1vos/Modelo_CNN_ProcImgs" target="_blank">
+        <img src="https://img.shields.io/badge/Repositorio-181717?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4> E-commerce con Pasarela de Pagos Simulada</h4>
+      <p>Aplicación web con autenticación de usuarios, persistencia en base de datos relacional y flujo completo de checkout simulado.</p>
+      <p><b>Stack:</b> PHP, MySQL, JavaScript, HTML5/CSS3</p>
+      <a href="https://elestadodemaximacoherencia.com/proyecto/html/index.html" target="_blank">
+        <img src="https://img.shields.io/badge/Demo_En_Vivo-4CAF50?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h4> Gestor de Eventos y Asistencia</h4>
+      <p>Sistema SPA para administración de asistentes y roles de usuario, implementando persistencia en LocalStorage y renderizado dinámico.</p>
+      <p><b>Stack:</b> JavaScript ES6+, LocalStorage, CSS3</p>
+      <a href="https://github.com/0l1vos/Aplicacion_web" target="_blank">
+        <img src="https://img.shields.io/badge/Repositorio-181717?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
     </td>
   </tr>
 </table>
 
 ---
 
-###  Mis Estadísticas y Actividad en GitHub
+###  Estadísticas
 
-<details>
-  <p align="center">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=0l1vos&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0l1vos&layout=compact&langs_count=8&theme=tokyonight"/>
-  </p>
-</details>
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=0l1vos&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0l1vos&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+</div>
 
-<p align="center">
-  <img src="https://github.com/Platane/platane/blob/output/github-contribution-grid-snake.svg" alt="Animación de Serpiente de Contribuciones"/>
-</p>
-
----
-
-### Mis Proyectos Destacados
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Aplicacion web Ecommerce</h4>
-      <p>Ecommerce funcional, en la cual mediante mi emprendimiento y la aplicacion gestiono los pedidos y muestro el catalogo disponible</p>
-      <a href="https://elyscent-mx.netlify.app/"target="_blank">Ver Pagina</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Entrenamiendo de un modelo para la deteccion de señales de trafico</h4>
-      <p>Mediante el entrenamiento CNN se desarrollo que se logre detectar las diferentes señales de trafico que existen.</p>
-      <a href="https://github.com/0l1vos/Modelo_CNN_ProcImgs" target="_blank">Ver Código</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Aplicacion web Ecommerce con sistema de registros y pasarela de pagos simulada</h4>
-      <p>Se implemento con una base de datos existente y en un host, en el cual se puede logear y simular un pedido</p>
-      <a href="https://elestadodemaximacoherencia.com/proyecto/html/index.html" target="_blank">Ver Pagina</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Aplicacion web que gestiona eventos y asistentes, con login y roles asignados</h4>
-      <p>Se puso en practica el almacenamiento de LocalStorage para la gestion de los eventos</p>
-      <a href="https://github.com/0l1vos/Aplicacion_web" target="_blank">Ver Código</a>
-    </td>
-  </tr>
-</table>
-
----
-
-### Contactame
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/emiliano-olivos-beltran-55a9ba372" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:olivosemiliano@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-</p>
+<div
